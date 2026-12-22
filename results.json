@@ -1,0 +1,10 @@
+[
+  {
+    "model": "dose only",
+    "dose_effect": 1.017
+  },
+  {
+    "model": "dose + group",
+    "dose_effect": -0.9622
+  }
+]

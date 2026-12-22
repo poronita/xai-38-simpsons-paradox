@@ -1,0 +1,3 @@
+model,dose_effect
+dose only,1.017
+dose + group,-0.9622
